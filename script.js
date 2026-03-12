@@ -1,4 +1,4 @@
-// Matrix Rain Effect - Balanced Pink Palette
+// Matrix Rain Effect - Pink and Green Cyberpunk
 const canvas = document.getElementById('matrixCanvas');
 if (canvas) {
     const ctx = canvas.getContext('2d');
@@ -24,11 +24,11 @@ if (canvas) {
     }
     initDrops();
 
-    // Pink color palette for matrix
-    const pinkColors = ['#ff1a66', '#ff3385', '#ff6699', '#ffb3cc', '#ffccdd', '#ffe6f0'];
+    // Pink and Green color palette for matrix
+    const colors = ['#ff1a66', '#ff3385', '#ff6699', '#00ff88', '#00cc6a', '#00ff99', '#33ffaa'];
 
     function drawMatrix() {
-        ctx.fillStyle = 'rgba(10, 4, 10, 0.04)';
+        ctx.fillStyle = 'rgba(5, 8, 5, 0.04)';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
 
         ctx.font = fontSize + 'px monospace';
@@ -38,9 +38,9 @@ if (canvas) {
             const x = i * fontSize;
             const y = drops[i] * fontSize;
 
-            // Random pink color from palette
-            const colorIndex = Math.floor(Math.random() * pinkColors.length);
-            ctx.fillStyle = pinkColors[colorIndex];
+            // Random color from pink and green palette
+            const colorIndex = Math.floor(Math.random() * colors.length);
+            ctx.fillStyle = colors[colorIndex];
 
             ctx.fillText(char, x, y);
 
@@ -85,10 +85,10 @@ window.addEventListener('scroll', () => {
 
     if (currentScroll > 50) {
         navbar.style.boxShadow = '0 4px 30px rgba(255, 26, 102, 0.2)';
-        navbar.style.background = 'rgba(10, 4, 10, 0.98)';
+        navbar.style.background = 'rgba(5, 8, 5, 0.98)';
     } else {
         navbar.style.boxShadow = 'none';
-        navbar.style.background = 'rgba(10, 4, 10, 0.95)';
+        navbar.style.background = 'rgba(5, 8, 5, 0.95)';
     }
 
     lastScroll = currentScroll;

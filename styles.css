@@ -1,12 +1,12 @@
-/* --- CYBERPUNK THEME --- */
+/* --- CYBERPUNK PINK & GREEN THEME --- */
 :root {
     /* Dark Theme Colors */
-    --bg-primary: #0a040a;
-    --bg-secondary: #120812;
-    --bg-tertiary: #1a0c1a;
-    --bg-grid: rgba(255, 26, 102, 0.06);
+    --bg-primary: #050805;
+    --bg-secondary: #0a120a;
+    --bg-tertiary: #0f1a0f;
+    --bg-grid: rgba(255, 26, 102, 0.03);
 
-    /* Pink Accent Palette - Balanced */
+    /* Pink Accent Palette - Cyberpunk */
     --pink-primary: #ff1a66;
     --pink-secondary: #ff3385;
     --pink-accent: #ff6699;
@@ -15,26 +15,29 @@
     --pink-hot: #ff004d;
     --pink-bright: #ff3399;
 
-    /* Lighter Pink Accents */
-    --pink-light: #ffb3cc;
-    --pink-pastel: #ffccdd;
-    --pink-soft: #ffe6f0;
-    --pink-faint: #fff5f8;
+    /* Green Accent Palette - Cyberpunk */
+    --green-primary: #00ff88;
+    --green-secondary: #00cc6a;
+    --green-accent: #00ff99;
+    --green-glow: rgba(0, 255, 136, 0.5);
+    --green-neon: #00ff88;
+    --green-hot: #00cc55;
+    --green-bright: #33ffaa;
 
-    /* Secondary Tech Colors - Balanced Pink */
-    --cyan-accent: #ffb3cc;
-    --purple-accent: #ff99bb;
-    --tech-blue: #ff80b3;
+    /* Tech Colors */
+    --cyan-accent: #00ffff;
+    --purple-accent: #ff00ff;
+    --tech-blue: #00ff88;
 
     /* Text Colors */
     --text-primary: #ffffff;
     --text-secondary: #b4b4c9;
     --text-muted: #6b6b8a;
-    --text-tech: #ffb3cc;
+    --text-tech: #00ff88;
 
     /* Gradient */
-    --gradient: linear-gradient(135deg, var(--pink-primary), var(--pink-secondary), var(--pink-light));
-    --gradient-tech: linear-gradient(135deg, var(--pink-neon), var(--pink-hot), var(--pink-light));
+    --gradient: linear-gradient(135deg, var(--pink-primary), var(--green-neon), var(--pink-secondary));
+    --gradient-tech: linear-gradient(135deg, var(--pink-neon), var(--green-neon), var(--cyan-accent));
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -91,7 +94,7 @@ ul {
     top: 0;
     left: 0;
     right: 0;
-    background: rgba(10, 4, 10, 0.95);
+    background: rgba(5, 8, 5, 0.95);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid rgba(255, 26, 102, 0.2);
     z-index: 1000;
@@ -150,8 +153,8 @@ ul {
 }
 
 .nav-links a:hover {
-    color: var(--pink-light);
-    text-shadow: 0 0 15px var(--pink-glow);
+    color: var(--green-neon);
+    text-shadow: 0 0 15px var(--green-glow);
 }
 
 .nav-links a:hover::after {
@@ -190,7 +193,7 @@ ul {
 
 .nav-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 0 30px var(--pink-glow);
+    box-shadow: 0 0 30px var(--pink-glow), 0 0 60px var(--green-glow);
 }
 
 /* --- HERO SECTION --- */
@@ -222,7 +225,7 @@ ul {
     left: 0;
     width: 100%;
     height: 100%;
-    opacity: 0.15;
+    opacity: 0.2;
 }
 
 .grid-lines {
@@ -233,7 +236,7 @@ ul {
     bottom: 0;
     background-image:
         linear-gradient(rgba(255, 26, 102, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 26, 102, 0.03) 1px, transparent 1px);
+        linear-gradient(90deg, rgba(0, 255, 136, 0.03) 1px, transparent 1px);
     background-size: 50px 50px;
     animation: gridMove 20s linear infinite;
 }
@@ -296,7 +299,7 @@ ul {
 
 .code-tag {
     font-family: 'Space Mono', monospace;
-    color: var(--pink-accent);
+    color: var(--pink-primary);
     font-size: 0.8rem;
     opacity: 0.7;
 }
@@ -308,7 +311,7 @@ ul {
 .hero-subtitle {
     font-family: 'Space Mono', monospace;
     font-size: 0.9rem;
-    color: var(--pink-light);
+    color: var(--green-neon);
     margin-bottom: var(--spacing-sm);
     letter-spacing: 2px;
     display: flex;
@@ -366,7 +369,7 @@ ul {
 }
 
 .tag-line {
-    color: var(--pink-light);
+    color: var(--green-primary);
     font-family: 'Space Mono', monospace;
     font-size: 1rem;
 }
@@ -446,7 +449,7 @@ ul {
 }
 
 .desc-bracket {
-    color: var(--pink-light);
+    color: var(--green-primary);
     font-family: 'Space Mono', monospace;
 }
 
@@ -461,13 +464,13 @@ ul {
 .tech-item {
     font-family: 'Orbitron', sans-serif;
     font-size: 0.8rem;
-    color: var(--tech-blue);
+    color: var(--green-bright);
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 .tech-divider {
-    color: var(--pink-pastel);
+    color: var(--pink-primary);
     opacity: 0.5;
 }
 
@@ -503,7 +506,7 @@ ul {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 0 35px var(--pink-glow), 0 0 70px rgba(255, 179, 204, 0.3);
+    box-shadow: 0 0 35px var(--pink-glow), 0 0 70px var(--green-glow);
 }
 
 .btn-glow {
@@ -524,12 +527,12 @@ ul {
 .btn-secondary {
     background: transparent;
     color: var(--text-primary);
-    border: 2px solid var(--pink-light);
+    border: 2px solid var(--green-primary);
     position: relative;
 }
 
 .btn-secondary:hover {
-    background: rgba(255, 179, 204, 0.1);
+    background: rgba(0, 255, 136, 0.1);
     border-color: var(--pink-primary);
     box-shadow: 0 0 25px var(--pink-glow);
 }
@@ -543,7 +546,7 @@ ul {
     align-items: center;
     gap: var(--spacing-md);
     padding: var(--spacing-md) var(--spacing-lg);
-    background: rgba(12, 4, 12, 0.8);
+    background: rgba(10, 8, 10, 0.8);
     border: 1px solid rgba(255, 26, 102, 0.2);
     border-radius: 3px;
     backdrop-filter: blur(10px);
@@ -574,7 +577,7 @@ ul {
 }
 
 .stat-divider {
-    color: var(--pink-pastel);
+    color: var(--pink-primary);
     opacity: 0.5;
     font-size: 1.2rem;
 }
@@ -607,7 +610,7 @@ ul {
 .ring-2 {
     width: 350px;
     height: 350px;
-    border-color: var(--pink-light);
+    border-color: var(--green-primary);
     animation-duration: 20s;
     animation-direction: reverse;
 }
@@ -615,7 +618,7 @@ ul {
 .ring-3 {
     width: 300px;
     height: 300px;
-    border-color: var(--pink-pastel);
+    border-color: var(--cyan-accent);
     animation-duration: 25s;
 }
 
@@ -637,7 +640,7 @@ ul {
     position: absolute;
     width: 150px;
     height: 150px;
-    background: radial-gradient(circle, var(--pink-neon), transparent);
+    background: radial-gradient(circle, var(--pink-neon), var(--green-neon), transparent);
     border-radius: 50%;
     animation: corePulse 3s ease-in-out infinite;
     filter: blur(30px);
@@ -653,7 +656,7 @@ ul {
     height: 80px;
     background: var(--gradient-tech);
     border-radius: 50%;
-    box-shadow: 0 0 50px var(--pink-glow);
+    box-shadow: 0 0 50px var(--pink-glow), 0 0 50px var(--green-glow);
     animation: coreBeat 1s ease-in-out infinite;
 }
 
@@ -673,7 +676,7 @@ ul {
     font-family: 'Space Mono', monospace;
     font-size: 2rem;
     color: var(--text-tech);
-    text-shadow: 0 0 10px var(--pink-glow);
+    text-shadow: 0 0 10px var(--green-glow);
     animation: float 6s ease-in-out infinite;
 }
 
@@ -681,24 +684,28 @@ ul {
     top: 10%;
     left: 20%;
     animation-delay: 0s;
+    color: var(--pink-primary);
 }
 
 .icon-2 {
     top: 30%;
     right: 15%;
     animation-delay: 1.5s;
+    color: var(--green-primary);
 }
 
 .icon-3 {
     bottom: 20%;
     left: 15%;
     animation-delay: 3s;
+    color: var(--pink-secondary);
 }
 
 .icon-4 {
     bottom: 30%;
     right: 25%;
     animation-delay: 4.5s;
+    color: var(--green-secondary);
 }
 
 @keyframes float {
@@ -724,7 +731,7 @@ section {
 }
 
 .section-subtitle {
-    color: var(--pink-light);
+    color: var(--green-primary);
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 4px;
@@ -759,7 +766,7 @@ section {
     left: -20px;
     right: -20px;
     height: 1px;
-    background: linear-gradient(90deg, transparent, var(--pink-light), transparent);
+    background: linear-gradient(90deg, transparent, var(--pink-primary), transparent);
     transform: translateY(-50%);
 }
 
@@ -767,7 +774,7 @@ section {
 .about {
     background: var(--bg-secondary);
     border-top: 1px solid rgba(255, 26, 102, 0.12);
-    border-bottom: 1px solid rgba(255, 26, 102, 0.12);
+    border-bottom: 1px solid rgba(0, 255, 136, 0.12);
 }
 
 .about-content {
@@ -808,12 +815,12 @@ section {
     display: flex;
     gap: var(--spacing-sm);
     padding: var(--spacing-sm);
-    background: rgba(12, 4, 12, 0.5);
-    border-left: 2px solid var(--pink-light);
+    background: rgba(10, 8, 10, 0.5);
+    border-left: 2px solid var(--pink-primary);
 }
 
 .quick-label {
-    color: var(--pink-pastel);
+    color: var(--green-primary);
     font-weight: 600;
     min-width: 120px;
     font-family: 'Orbitron', sans-serif;
@@ -843,7 +850,7 @@ section {
     height: 100%;
     border-radius: 10px;
     background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
-    border: 3px solid var(--pink-light);
+    border: 3px solid var(--pink-primary);
     position: relative;
     overflow: hidden;
     box-shadow: 0 0 50px rgba(255, 26, 102, 0.3);
@@ -904,8 +911,8 @@ section {
 
 .skill-card:hover {
     transform: translateY(-10px);
-    border-color: var(--pink-primary);
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 179, 204, 0.2);
+    border-color: var(--green-primary);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 136, 0.2);
 }
 
 .skill-card:hover::before {
@@ -915,7 +922,7 @@ section {
 .skill-icon {
     font-size: 3rem;
     margin-bottom: var(--spacing-md);
-    filter: drop-shadow(0 0 12px var(--pink-glow));
+    filter: drop-shadow(0 0 12px var(--green-glow));
 }
 
 .skill-title {
@@ -957,8 +964,8 @@ section {
 
 .project-card:hover {
     transform: translateY(-10px);
-    border-color: var(--pink-primary);
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(255, 179, 204, 0.2);
+    border-color: var(--green-primary);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 255, 136, 0.2);
 }
 
 .project-image {
@@ -1029,7 +1036,7 @@ section {
 }
 
 .project-link {
-    color: var(--pink-light);
+    color: var(--green-primary);
     font-weight: 600;
     transition: color var(--transition-fast);
     font-family: 'Orbitron', sans-serif;
@@ -1077,13 +1084,13 @@ section {
     padding: var(--spacing-sm) var(--spacing-md);
     border-radius: 5px;
     transition: all var(--transition-fast);
-    background: rgba(12, 4, 12, 0.5);
+    background: rgba(10, 8, 10, 0.5);
     border: 1px solid rgba(255, 26, 102, 0.15);
 }
 
 .contact-link:hover {
-    background: rgba(255, 179, 204, 0.1);
-    border-color: var(--pink-primary);
+    background: rgba(0, 255, 136, 0.1);
+    border-color: var(--green-primary);
     transform: translateX(10px);
 }
 
@@ -1105,7 +1112,7 @@ section {
 
 .form-group label {
     display: block;
-    color: var(--pink-light);
+    color: var(--green-primary);
     margin-bottom: var(--spacing-xs);
     font-weight: 600;
     font-family: 'Orbitron', sans-serif;
@@ -1130,8 +1137,8 @@ section {
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: var(--pink-primary);
-    box-shadow: 0 0 20px rgba(255, 26, 102, 0.2);
+    border-color: var(--green-primary);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
 }
 
 .form-group textarea {
