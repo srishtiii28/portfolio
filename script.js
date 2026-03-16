@@ -172,34 +172,6 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// Cyberpunk title cycling effect
-const heroTitles = document.querySelectorAll('.hero-tagline');
-const titles = [
-    ['FULL-STACK DEVELOPER', 'CODE ARCHITECT', 'INNOVATION ENGINE'],
-    ['BUILDING THE FUTURE', 'ENGINEERING EXCELLENCE', 'CRAFTING DIGITAL'],
-    ['PROBLEM SOLVER', 'SYSTEM ARCHITECT', 'TECH LEADER']
-];
-let titleRow = 0;
-
-function cycleTitles() {
-    heroTitles.forEach((title, index) => {
-        const gradientText = title.querySelector('.gradient-text');
-        if (gradientText && titles[titleRow] && titles[titleRow][index]) {
-            gradientText.style.opacity = '0';
-            setTimeout(() => {
-                gradientText.textContent = titles[titleRow][index];
-                gradientText.style.opacity = '1';
-            }, 300);
-        }
-    });
-
-    titleRow = (titleRow + 1) % titles.length;
-    setTimeout(cycleTitles, 4000);
-}
-
-// Start title cycling after initial load
-setTimeout(cycleTitles, 2000);
-
 // Add loading animation
 window.addEventListener('load', () => {
     document.body.style.opacity = '1';
